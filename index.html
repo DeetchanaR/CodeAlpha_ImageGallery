@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>MY IMAGE GALLERY</h1>
+
+    <!-- Search Bar -->
+    <input type="text" id="searchBox" placeholder="Search images...">
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="animals">Animals</button>
+      <button data-filter="flowers">Flowers</button>
+      <button data-filter="food">Food</button>
+    </div>
+
+    <!-- Gallery -->
+     <div class="gallery">
+
+ <!-- Nature -->
+<div class="image nature" data-name="Forest"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYL1NzwEkpdrCwkfDMem4hL3OmOCCBlIa5Sw&s" alt="Forest"></div>
+<div class="image nature" data-name="Desert"><img src="Desert.jpg" alt="Desert"></div>
+<div class="image nature" data-name="Mountain"><img src="Mountain.jpg" alt="Mountain"></div>
+<div class="image nature" data-name="Lake"><img src="Lake.jpg" alt="Lake"></div>
+<div class="image nature" data-name="River"><img src="River.jpg" alt="River"></div>
+<div class="image nature" data-name="Beach"><img src="Beach.jpg" alt="Beach"></div>
+<div class="image nature" data-name="Hill"><img src="Hill.jpg" alt="Hill"></div>
+<div class="image nature" data-name="Ocean"><img src="Ocean.jpg" alt="Ocean"></div>
+
+<!-- Animals -->
+<div class="image animals" data-name="Dog"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600" alt="Dog"></div>
+<div class="image animals" data-name="Fox"><img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600" alt="Fox"></div>
+<div class="image animals" data-name="Cat"><img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600" alt="Cat"></div>
+<div class="image animals" data-name="Lion"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600" alt="Lion"></div>
+<div class="image animals" data-name="Elephant"><img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=600" alt="Elephant"></div>
+<div class="image animals" data-name="Tiger"><img src="https://images.pexels.com/photos/145939/pexels-photo-145939.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tiger"></div>
+<div class="image animals" data-name="Bird"><img src="https://images.pexels.com/photos/349758/hummingbird-bird-birds-349758.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bird"></div>
+<div class="image animals" data-name="Cheetah"><img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=600" alt="Cheetah"></div>
+
+
+<!-- Flowers -->
+
+<div class="image flowers" data-name="Rose">
+  <img src="https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Rose">
+</div>
+
+<div class="image flowers" data-name="Sunflower">
+  <img src="https://images.pexels.com/photos/33044/sunflower-sun-summer-yellow.jpg?auto=compress&cs=tinysrgb&w=600" alt="Sunflower">
+</div>
+
+<div class="image flowers" data-name="Tulip">
+  <img src="https://images.pexels.com/photos/36729/tulip-flower-bloom-pink.jpg?auto=compress&cs=tinysrgb&w=600" alt="Tulip">
+</div>
+
+<div class="image flowers" data-name="Lavender">
+  <img src="https://images.pexels.com/photos/207518/pexels-photo-207518.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lavender">
+</div>
+
+<div class="image flowers" data-name="Daisy">
+  <img src="Daisy.jpg" alt="Daisy">
+</div>
+
+<div class="image flowers" data-name="Lotus">
+  <img src="Lotus.jpg" alt="Lotus">
+</div>
+
+<div class="image flowers" data-name="Orchid">
+  <img src="Orchid.jpg" alt="Orchid">
+</div>
+
+<div class="image flowers" data-name="Cherry Blossom">
+  <img src="Cherry blossom.jpg" alt="Cherry Blossom">
+</div>
+
+
+<!-- Food -->
+<div class="image food" data-name="Salad"><img src="Saled.jpg" alt="Salad"></div>
+<div class="image food" data-name="Pizza"><img src="Pizza.jpg" alt="Pizza"></div>
+<div class="image food" data-name="Burger"><img src="Burger.jpg" alt="Burger"></div>
+<div class="image food" data-name="Noodles"><img src="noodles.jpg" alt="Noodles"></div>
+<div class="image food" data-name="Biryani"><img src="Biryani.jpg" alt="Biryani"></div>
+<div class="image food" data-name="Dosa"><img src="Dosa.jpg" alt="Dosa"></div>
+<div class="image food" data-name="Dessert"><img src="Dessert.jpg" alt="Dessert"></div>
+<div class="image food" data-name="Coffee"><img src="Coffee.jpg" alt="Coffee"></div>
+
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <span class="close">×</span>
+    <button class="prev">❮</button>
+    <img class="lightbox-img" src="">
+    <button class="next">❯</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
